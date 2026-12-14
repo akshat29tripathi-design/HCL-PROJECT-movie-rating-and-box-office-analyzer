@@ -1,0 +1,6 @@
+,audience_rating,critic_rating,production_budget_usd_m,worldwide_gross_usd_m,roi_multiple
+audience_rating,1.0,0.705,-0.05,0.03,0.097
+critic_rating,0.705,1.0,-0.064,-0.045,-0.021
+production_budget_usd_m,-0.05,-0.064,1.0,0.731,0.231
+worldwide_gross_usd_m,0.03,-0.045,0.731,1.0,0.706
+roi_multiple,0.097,-0.021,0.231,0.706,1.0

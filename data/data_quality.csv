@@ -1,0 +1,7 @@
+metric,value
+raw rows,240
+clean rows,240
+missing audience ratings,1
+missing critic ratings,1
+duplicate movie IDs,0
+synthetic dataset,Yes
